@@ -2,7 +2,7 @@
 
 A preliminary COMSOL study of a self-designed centrifugal pump. The model uses water and a rigid, open impeller.
 
-> **Status:** Preliminary. Mesh independence and experimental validation remain open. CAD and COMSOL files are private.
+
 
 ## Model
 
@@ -91,17 +91,6 @@ The mesher locally reduced layer thickness to 15% of its target. The final solut
 
 ![Solver convergence](08_solver_convergence.png)
 
-## Outstanding Checks
-
-- Confirm the physical inlet and fluid connectivity.
-- Inspect the 1 mm clearance and its mesh.
-- Verify stationary casing and rotating impeller wall conditions.
-- Confirm the rotation direction.
-- Review low-quality elements and blade wall resolution.
-- Repeat on a refined mesh and compare pressure rise and torque.
-- Verify all wetted torque surfaces and the sign convention.
-- Calculate total head and evaluate additional flow rates.
-- Compare against measurements or a suitable benchmark.
 
 ## Files and reuse
 
