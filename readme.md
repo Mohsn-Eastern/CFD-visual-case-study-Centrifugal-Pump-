@@ -108,9 +108,6 @@ velocity–pressure and 2.2 × 10⁻⁴ for turbulence.
 </details>
 
 <details>
-<summary><strong>Second Attempt: Modified Geometry and Results</strong></summary>
-
-<details>
 <summary><strong>Second Attempt: Boundary Conditions</strong></summary>
 
 ## Second Attempt: Boundary Conditions
@@ -145,6 +142,11 @@ override it on their selected boundaries.
 ![Wall boundary condition, second attempt](20_wall_boundary_second_attempt.png)
 
 </details>
+
+</details>
+
+<details>
+<summary><strong>Second Attempt: Modified Geometry and Results</strong></summary>
 
 ## Second Attempt: Modified Geometry
 
