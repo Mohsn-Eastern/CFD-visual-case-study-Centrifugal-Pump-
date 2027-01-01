@@ -110,6 +110,42 @@ velocity–pressure and 2.2 × 10⁻⁴ for turbulence.
 <details>
 <summary><strong>Second Attempt: Modified Geometry and Results</strong></summary>
 
+<details>
+<summary><strong>Second Attempt: Boundary Conditions</strong></summary>
+
+## Second Attempt: Boundary Conditions
+
+### Inlet
+
+Boundary 40 uses a normal inflow velocity of 1 m/s. Turbulence
+intensity is 5%, with a geometry-based turbulence length scale.
+
+![Inlet boundary condition, second attempt](21_inlet_boundary_second_attempt.png)
+
+### Outlet
+
+Boundary 1 uses a static-pressure setting of 0 Pa. Backflow
+suppression is enabled; normal flow is not selected.
+
+![Outlet boundary condition, second attempt](22_outlet_boundary_second_attempt.png)
+
+### Rotating Fluid Region
+
+Domain 2 is selected as the rotating fluid region. It rotates at
+1,000 rpm about the global y-axis through the origin. The initial
+angle is 0 rad.
+
+![Rotating fluid domain, second attempt](23_rotating_domain_second_attempt.png)
+
+### Default Wall Setting
+
+The default wall condition is no slip. Other boundary conditions
+override it on their selected boundaries.
+
+![Wall boundary condition, second attempt](20_wall_boundary_second_attempt.png)
+
+</details>
+
 ## Second Attempt: Modified Geometry
 
 The second simulation removes an additional spiral-shaped feature from
